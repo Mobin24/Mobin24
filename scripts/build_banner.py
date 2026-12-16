@@ -1,4 +1,4 @@
-"""Generates assets/banner-dark.svg and banner-light.svg (animated, TWS purple/amber). Run: python3 scripts/build_banner.py"""
+"""Generates assets/banner-dark.svg and banner-light.svg (animated, sky blue/teal). Run: python3 scripts/build_banner.py"""
 import base64, io, json, pathlib
 from PIL import Image
 
@@ -8,18 +8,16 @@ buf = io.BytesIO(); im.save(buf, "PNG", optimize=True)
 LOGO = base64.b64encode(buf.getvalue()).decode()
 
 THEMES = {
-    "dark":  dict(bg1="#0a0612", bg2="#1a0f33", text="#ffffff", sub="#c9b8ee", chip="#ffffff14", chipb="#7a4fc4aa", glow="#7a4fc4"),
-    "light": dict(bg1="#faf7ff", bg2="#ebe1ff", text="#1b1033", sub="#5b3f99", chip="#7a4fc41a", chipb="#7a4fc4aa", glow="#b79af0"),
+    "dark":  dict(bg1="#06101b", bg2="#0b2236", text="#ffffff", sub="#a9d8f0", chip="#ffffff12", chipb="#1a9ad6aa", glow="#1a9ad6"),
+    "light": dict(bg1="#f5fbff", bg2="#dcefff", text="#0b2236", sub="#0f6e9e", chip="#1a9ad61a", chipb="#1a9ad6aa", glow="#8fd0f0"),
 }
 TAGLINES = [
-    "Senior Developer Advocate @ Temporal",
-    "Founder &amp; Educator @ TrainWithShubham",
-    "DevOps · Cloud · Platform Engineering · AI",
-    "Teaching DevOps live, in Hindi &amp; English",
+    "Aspiring DevOps &amp; IT Support Engineer",
+    "Front-end AI Engineer Intern @ FlyRank AI",
+    "Linux · AWS · Docker · Kubernetes · Terraform",
+    "CS @ Northern University Bangladesh · 2027",
 ]
-try: YT = json.loads((pathlib.Path(__file__).resolve().parent.parent / "stats.json").read_text())["youtube"]
-except Exception: YT = "201K+"
-STATS = [(YT, "YouTube"), ("350K", "Community"), ("15K+", "Taught Live"), ("2,500+", "Placed")]
+STATS = [("Linux", "Windows · Ubuntu"), ("AWS", "EC2 · S3 · IAM"), ("CI/CD", "Actions · Jenkins"), ("Observe", "Prom · Grafana")]
 
 def build(name, t):
     tag = ""
@@ -32,18 +30,18 @@ def build(name, t):
         x = 250 + i * 175
         chips += f'''<g style="animation:rise .8s {0.4+i*.12}s backwards"><rect x="{x}" y="205" width="160" height="58" rx="14" fill="{t['chip']}" stroke="{t['chipb']}"/>
 <text x="{x+80}" y="233" text-anchor="middle" class="num">{v}</text><text x="{x+80}" y="252" text-anchor="middle" class="lab">{l}</text></g>\n'''
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Shubham Londhe: Senior Developer Advocate at Temporal, Founder of TrainWithShubham">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t['bg1']}"/><stop offset="1" stop-color="{t['bg2']}"/></linearGradient>
-<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#7a4fc4"><animate attributeName="stop-color" values="#7a4fc4;#ffc86b;#7a4fc4" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ffc86b"><animate attributeName="stop-color" values="#ffc86b;#7a4fc4;#ffc86b" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#1a9ad6"><animate attributeName="stop-color" values="#1a9ad6;#4fd1c5;#1a9ad6" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4fd1c5"><animate attributeName="stop-color" values="#4fd1c5;#1a9ad6;#4fd1c5" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
 <radialGradient id="g1"><stop offset="0" stop-color="{t['glow']}" stop-opacity=".55"/><stop offset="1" stop-color="{t['glow']}" stop-opacity="0"/></radialGradient>
-<radialGradient id="g2"><stop offset="0" stop-color="#ffc86b" stop-opacity=".35"/><stop offset="1" stop-color="#ffc86b" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#4fd1c5" stop-opacity=".35"/><stop offset="1" stop-color="#4fd1c5" stop-opacity="0"/></radialGradient>
 <clipPath id="r"><rect x="40" y="50" width="180" height="180" rx="36"/></clipPath>
 <clipPath id="c"><rect width="1000" height="300" rx="20"/></clipPath>
 </defs>
 <style>
 text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
-.name{{font-size:50px;font-weight:800;fill:url(#name)}}
+.name{{font-size:46px;font-weight:800;fill:url(#name)}}
 .tag{{font-size:22px;font-weight:600;fill:{t["sub"]};opacity:0}}
 .num{{font-size:22px;font-weight:800;fill:{t['text']}}}
 .lab{{font-size:12px;fill:{t['sub']};letter-spacing:1px;text-transform:uppercase}}
@@ -58,8 +56,8 @@ text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
 <circle cx="900" cy="60" r="200" fill="url(#g2)"><animate attributeName="cy" values="60;140;60" dur="11s" repeatCount="indefinite"/></circle>
 <g stroke="{t['glow']}" stroke-opacity=".12">{"".join(f'<line x1="{x}" y1="0" x2="{x}" y2="300"/>' for x in range(0,1001,50))}{"".join(f'<line x1="0" y1="{y}" x2="1000" y2="{y}"/>' for y in range(0,301,50))}</g>
 <g style="animation:float 4s ease-in-out infinite"><image href="data:image/png;base64,{LOGO}" x="40" y="50" width="180" height="180" clip-path="url(#r)"/>
-<rect x="40" y="50" width="180" height="180" rx="36" fill="none" stroke="#7a4fc4" stroke-width="2"/></g>
-<text class="name" x="250" y="118" style="animation:rise .8s backwards">Shubham Londhe</text>
+<rect x="40" y="50" width="180" height="180" rx="36" fill="none" stroke="#1a9ad6" stroke-width="2"/></g>
+<text class="name" x="250" y="118" style="animation:rise .8s backwards">Md Abdullah All Mobin</text>
 {tag}{chips}
 </g></svg>'''
     (root / f"assets/banner-{name}.svg").write_text(svg)
