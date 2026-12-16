@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer, Front-end AI Engineer Intern at FlyRank AI, Computer Science student at Northern University Bangladesh.">
+    <img src="assets/banner-dark.svg" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Docker, Kubernetes and Terraform.">
   </picture>
 </a>
 

@@ -13,9 +13,7 @@ THEMES = {
 }
 TAGLINES = [
     "Aspiring DevOps &amp; IT Support Engineer",
-    "Front-end AI Engineer Intern @ FlyRank AI",
     "Linux · AWS · Docker · Kubernetes · Terraform",
-    "CS @ Northern University Bangladesh · 2027",
 ]
 STATS = [("Linux", "Windows · Ubuntu"), ("AWS", "EC2 · S3 · IAM"), ("CI/CD", "Actions · Jenkins"), ("Observe", "Prom · Grafana")]
 
@@ -45,7 +43,7 @@ text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
 .tag{{font-size:22px;font-weight:600;fill:{t["sub"]};opacity:0}}
 .num{{font-size:22px;font-weight:800;fill:{t['text']}}}
 .lab{{font-size:12px;fill:{t['sub']};letter-spacing:1px;text-transform:uppercase}}
-@keyframes cycle{{0%{{opacity:0;transform:translateY(8px)}}4%,22%{{opacity:1;transform:none}}26%,100%{{opacity:0}}}}
+@keyframes cycle{{0%{{opacity:0;transform:translateY(8px)}}{16/n:g}%,{88/n:g}%{{opacity:1;transform:none}}{104/n:g}%,100%{{opacity:0}}}}
 @keyframes rise{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}
 @keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.t0{{opacity:1}}}}
