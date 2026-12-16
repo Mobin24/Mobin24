@@ -17,14 +17,14 @@
 
 ## 🙋 About me
 
-Computer Science student (graduating Jan 2027) with hands-on experience troubleshooting Windows and Linux systems, networking (TCP/IP, DNS), access control and security compliance, plus scripting to automate routine checks. Known for clear technical documentation. Looking for a **junior IT Support Engineer (EUC)** or **DevOps** role where I can give end users fast, reliable and well-documented support.
+Computer Science student with hands-on experience troubleshooting Windows and Linux systems, networking (TCP/IP, DNS), access control and security compliance, plus scripting to automate routine checks. Known for clear technical documentation. Looking for a **junior IT Support Engineer (EUC)** or **DevOps** role where I can give end users fast, reliable and well-documented support.
 
 ## 🚀 What I'm doing now
 
-- 🤖 **Front-end AI Engineer Intern at FlyRank AI** (Jul 2026 – ongoing, remote): selected for the Front-end AI Engineering track under the Claude Partner Network. Building a responsive site in React and Tailwind CSS, and writing prompt and QA documentation for a remote team
 - ☁️ **Building DevOps and cloud labs**: Linux, AWS, CI/CD, monitoring and automatic recovery
 - 🎥 **Teaching on [YouTube](https://www.youtube.com/@AbdullahAllMobin00)**: hands-on AWS, Linux and DevOps tutorials in Bangla
-- 🎓 **BS in Computer Science** at Northern University Bangladesh (Sept 2023 – Jan 2027)
+- 🤖 **Intern at FlyRank AI** (Jul 2026 – ongoing, remote): working with a remote team in the AI-native engineering track under the Claude Partner Network. Writing prompt and QA documentation, and building a responsive React and Tailwind CSS site with AI coding tools
+- 🎓 **BS in Computer Science** at Northern University Bangladesh
 
 ## 🧰 Skills
 
