@@ -12,8 +12,9 @@ THEMES = {
     "light": dict(bg1="#f5fbff", bg2="#dcefff", text="#0b2236", sub="#0f6e9e", chip="#1a9ad61a", chipb="#1a9ad6aa", glow="#8fd0f0"),
 }
 TAGLINES = [
-    "Aspiring DevOps &amp; IT Support Engineer",
+    "Aspiring DevOps Engineer",
     "Linux · AWS · Azure · Docker · Kubernetes",
+    "Open to DevOps · Cloud · SRE · IT Support roles",
 ]
 STATS = [("Linux", "Windows · Ubuntu"), ("Cloud", "AWS · Azure"), ("CI/CD", "Actions · Jenkins"), ("Observe", "Prom · Grafana")]
 

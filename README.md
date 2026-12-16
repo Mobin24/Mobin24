@@ -1,8 +1,8 @@
 <a href="https://ewproxx.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=6c87234">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=6c87234">
-    <img src="assets/banner-dark.svg?v=6c87234" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Azure, Docker and Kubernetes.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=devops1">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=devops1">
+    <img src="assets/banner-dark.svg?v=devops1" alt="Md Abdullah All Mobin: aspiring DevOps Engineer working with Linux, AWS, Azure, Docker and Kubernetes.">
   </picture>
 </a>
 
@@ -13,11 +13,15 @@
   <a href="mailto:mdabdullahallmobin00@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<h3 align="center">Hi there 👋 I'm Mobin, a Computer Science student from Dhaka, Bangladesh</h3>
+<h3 align="center">Hi there 👋 I'm Mobin, an aspiring DevOps Engineer from Dhaka, Bangladesh</h3>
 
 ## 🙋 About me
 
-Computer Science student with hands-on experience troubleshooting Windows and Linux systems, networking (TCP/IP, DNS), access control and security compliance, plus scripting to automate routine checks. Known for clear technical documentation. Looking for a **junior IT Support Engineer (EUC)** or **DevOps** role where I can give end users fast, reliable and well-documented support.
+Aspiring **DevOps Engineer** and Computer Science student who builds hands-on labs that work like real production environments: CI/CD pipelines, infrastructure as code, containers, monitoring and automatic recovery. I like automating repetitive work, finding problems before users notice them, and documenting every step clearly.
+
+Strong fundamentals in Linux and Windows administration, networking (TCP/IP, DNS, DHCP, firewalls) and least-privilege access support this, so I can also work in **Cloud** and **IT Support** roles.
+
+🎯 **Target roles:** DevOps Engineer · Cloud Engineer · SRE · IT Support Engineer
 
 ## 🚀 What I'm doing now
 
@@ -27,11 +31,6 @@ Computer Science student with hands-on experience troubleshooting Windows and Li
 - 🎓 **BS in Computer Science** at Northern University Bangladesh
 
 ## 🧰 Skills
-
-<p align="center">
-  <b>Operating systems</b><br>
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu&theme=dark" alt="Windows, Linux, Ubuntu">
-</p>
 
 <p align="center">
   <b>Cloud & DevOps</b><br>
@@ -47,6 +46,11 @@ Computer Science student with hands-on experience troubleshooting Windows and Li
   <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white" alt="Trivy">
   <img src="https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white" alt="Dependabot">
   <img src="https://img.shields.io/badge/systemd_%2F_Cron-30D475?style=for-the-badge&logo=linux&logoColor=black" alt="systemd and Cron">
+</p>
+
+<p align="center">
+  <b>Operating systems</b><br>
+  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu&theme=dark" alt="Windows, Linux, Ubuntu">
 </p>
 
 <p align="center">
@@ -116,7 +120,7 @@ Computer Science student with hands-on experience troubleshooting Windows and Li
 
 ## 🤝 Let's connect
 
-- 💼 **Open to:** junior IT Support Engineer (EUC) and DevOps roles
+- 💼 **Open to:** junior DevOps Engineer roles, plus Cloud, SRE and IT Support roles
 - 🌐 **Portfolio:** [ewproxx.vercel.app](https://ewproxx.vercel.app/)
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/mobin00/) or [email](mailto:mdabdullahallmobin00@gmail.com)
 - 📍 Dhaka, Bangladesh
