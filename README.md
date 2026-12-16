@@ -11,7 +11,6 @@
   <a href="https://www.linkedin.com/in/mobin00/"><img src="https://img.shields.io/badge/LinkedIn-mobin00-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@AbdullahAllMobin00?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-AbdullahAllMobin00-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="mailto:mdabdullahallmobin00@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Mobin24"><img src="https://img.shields.io/github/followers/Mobin24?style=for-the-badge&logo=github&color=1A9AD6" alt="GitHub followers"></a>
 </p>
 
 <h3 align="center">Hi there 👋 I'm Mobin, a Computer Science student from Dhaka, Bangladesh</h3>
@@ -26,29 +25,6 @@ Computer Science student (graduating Jan 2027) with hands-on experience troubles
 - ☁️ **Building DevOps and cloud labs**: Linux, AWS, CI/CD, monitoring and automatic recovery
 - 🎥 **Teaching on [YouTube](https://www.youtube.com/@AbdullahAllMobin00)**: hands-on AWS, Linux and DevOps tutorials in Bangla
 - 🎓 **BS in Computer Science** at Northern University Bangladesh (Sept 2023 – Jan 2027)
-
-## 🛠️ Featured projects
-
-### ☁️ [Cloud Service Platform: Monitoring, Automation & Recovery](https://github.com/Mobin24/devops-assessment-Mobin)
-
-<img src="https://skillicons.dev/icons?i=bash,linux,prometheus,grafana,terraform,aws,docker,kubernetes,githubactions" alt="Bash, Linux, Prometheus, Grafana, Terraform, AWS, Docker, Kubernetes, GitHub Actions" height="36">
-
-- Wrote a Bash health-check script for CPU, memory and disk usage with warning/critical thresholds and log rotation, run every 5 minutes by a systemd timer
-- Set up monitoring dashboards and 4 alert rules (Prometheus, Grafana, Loki) so problems are spotted before users report them
-- Automated deployment with a health check and automatic rollback on failure, with every step documented with evidence logs and screenshots
-- Managed access with least-privilege IAM roles and removed SSH access entirely, using AWS SSM for remote administration
-
-### 🌐 [NGINX Reverse Proxy & Load Balancing](https://github.com/Mobin24/Nginx_Test_App)
-
-<img src="https://skillicons.dev/icons?i=nginx,docker,aws,linux" alt="NGINX, Docker Compose, AWS EC2, Linux" height="36">
-
-- Set up and secured a multi-service web stack on a Linux server with HTTPS (Certbot), load balancing, rate limiting and security headers
-
-### 🔒 [Expense Tracker: Secure CI/CD Pipeline](https://github.com/Mobin24/expense_tracker_ci_cd)
-
-<img src="https://skillicons.dev/icons?i=githubactions,docker,aws,react,nodejs,mongodb" alt="GitHub Actions, Docker, AWS EC2, React, Node.js, MongoDB" height="36">
-
-- Added automatic vulnerability scanning (Trivy) that blocks releases with critical security issues, keeping deployments compliant
 
 ## 🧰 Skills
 
@@ -84,6 +60,29 @@ Computer Science student (graduating Jan 2027) with hands-on experience troubles
 </p>
 
 <p align="center"><sub>Networking: TCP/IP · DNS · DHCP · ports & firewalls · HTTPS/TLS · SSH &nbsp;|&nbsp; Documentation: runbooks and technical write-ups</sub></p>
+
+## 🛠️ Featured projects
+
+### ☁️ [Cloud Service Platform: Monitoring, Automation & Recovery](https://github.com/Mobin24/devops-assessment-Mobin)
+
+<img src="https://skillicons.dev/icons?i=bash,linux,prometheus,grafana,terraform,aws,docker,kubernetes,githubactions" alt="Bash, Linux, Prometheus, Grafana, Terraform, AWS, Docker, Kubernetes, GitHub Actions" height="36">
+
+- Wrote a Bash health-check script for CPU, memory and disk usage with warning/critical thresholds and log rotation, run every 5 minutes by a systemd timer
+- Set up monitoring dashboards and 4 alert rules (Prometheus, Grafana, Loki) so problems are spotted before users report them
+- Automated deployment with a health check and automatic rollback on failure, with every step documented with evidence logs and screenshots
+- Managed access with least-privilege IAM roles and removed SSH access entirely, using AWS SSM for remote administration
+
+### 🌐 [NGINX Reverse Proxy & Load Balancing](https://github.com/Mobin24/Nginx_Test_App)
+
+<img src="https://skillicons.dev/icons?i=nginx,docker,aws,linux" alt="NGINX, Docker Compose, AWS EC2, Linux" height="36">
+
+- Set up and secured a multi-service web stack on a Linux server with HTTPS (Certbot), load balancing, rate limiting and security headers
+
+### 🔒 [Expense Tracker: Secure CI/CD Pipeline](https://github.com/Mobin24/expense_tracker_ci_cd)
+
+<img src="https://skillicons.dev/icons?i=githubactions,docker,aws,react,nodejs,mongodb" alt="GitHub Actions, Docker, AWS EC2, React, Node.js, MongoDB" height="36">
+
+- Added automatic vulnerability scanning (Trivy) that blocks releases with critical security issues, keeping deployments compliant
 
 ## 🎥 On YouTube
 
