@@ -1,8 +1,8 @@
 <a href="https://ewproxx.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Azure, Docker and Kubernetes.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=6c87234">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=6c87234">
+    <img src="assets/banner-dark.svg?v=6c87234" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Azure, Docker and Kubernetes.">
   </picture>
 </a>
 
