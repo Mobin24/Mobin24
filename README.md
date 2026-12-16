@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Docker, Kubernetes and Terraform.">
+    <img src="assets/banner-dark.svg" alt="Md Abdullah All Mobin: aspiring DevOps and IT Support Engineer working with Linux, AWS, Azure, Docker and Kubernetes.">
   </picture>
 </a>
 
@@ -21,7 +21,7 @@ Computer Science student with hands-on experience troubleshooting Windows and Li
 
 ## 🚀 What I'm doing now
 
-- ☁️ **Building DevOps and cloud labs**: Linux, AWS, CI/CD, monitoring and automatic recovery
+- ☁️ **Building DevOps and cloud labs**: Linux, AWS, Azure, CI/CD, monitoring and automatic recovery
 - 🎥 **Teaching on [YouTube](https://www.youtube.com/@AbdullahAllMobin00)**: hands-on AWS, Linux and DevOps tutorials in Bangla
 - 🤖 **Intern at FlyRank AI** (Jul 2026 – ongoing, remote): working with a remote team in the AI-native engineering track under the Claude Partner Network. Writing prompt and QA documentation, and building a responsive React and Tailwind CSS site with AI coding tools
 - 🎓 **BS in Computer Science** at Northern University Bangladesh
@@ -35,7 +35,8 @@ Computer Science student with hands-on experience troubleshooting Windows and Li
 
 <p align="center">
   <b>Cloud & DevOps</b><br>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,jenkins,nginx&theme=dark" alt="AWS, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, NGINX">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,githubactions,jenkins,nginx&theme=dark" alt="AWS, Azure, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, NGINX"><br>
+  <sub><b>AWS:</b> EC2 · S3 · IAM · VPC · CloudWatch &nbsp;|&nbsp; <b>Azure:</b> Virtual Machines · Blob Storage · Entra ID (RBAC) · VNet · Azure Monitor</sub>
 </p>
 
 <p align="center">

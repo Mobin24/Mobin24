@@ -13,9 +13,9 @@ THEMES = {
 }
 TAGLINES = [
     "Aspiring DevOps &amp; IT Support Engineer",
-    "Linux · AWS · Docker · Kubernetes · Terraform",
+    "Linux · AWS · Azure · Docker · Kubernetes",
 ]
-STATS = [("Linux", "Windows · Ubuntu"), ("AWS", "EC2 · S3 · IAM"), ("CI/CD", "Actions · Jenkins"), ("Observe", "Prom · Grafana")]
+STATS = [("Linux", "Windows · Ubuntu"), ("Cloud", "AWS · Azure"), ("CI/CD", "Actions · Jenkins"), ("Observe", "Prom · Grafana")]
 
 def build(name, t):
     tag = ""
